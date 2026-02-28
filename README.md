@@ -15,9 +15,11 @@ This app lets you **tap a button to increment a count**, with the UI updating in
 - Clean and simple layout
 - Built using Flutter & Material Design
 
+<img src="assests/photo.png" width="300">
+
 ---
 
-## 🧠 What You Learn From This App
+## 🧠 What I Learned From This App
 
 - Difference between `StatelessWidget` and `StatefulWidget`
 - How `setState()` works
